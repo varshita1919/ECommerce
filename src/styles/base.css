@@ -1,0 +1,43 @@
+:root{
+    --amz-dark:#131921;
+    --amz-dark-2:#232f3e;
+    --amz-yellow:#ffd814;
+    --amz-yellow-2:#fcd200;
+    --text:#111;
+    --bg:#f3f3f3;
+    --card:#fff;
+    --muted:#6b7280;
+  }
+  
+  [data-theme="dark"]{
+    --bg:#0f1724;
+    --card:#898588;
+    --text:#fcfcfc;
+    --muted:#99a8c2;
+  }
+  
+  html, body, #root { height: 100%; }
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  
+  .container{ max-width: 1200px; }
+  .app-main{ padding-bottom: 3rem; }
+  
+  .btn-amz-yellow{
+    background: var(--amz-yellow);
+    border: 1px solid #f0c14b;
+  }
+  .btn-amz-yellow:hover{ background: var(--amz-yellow-2); }
+  .btn-outline-amz{
+    border:1px solid #d5d9d9;
+    background:transparent;
+  }
+  .btn-outline-amz:hover{
+    background:#f7fafa;
+  }
+  

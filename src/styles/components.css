@@ -1,0 +1,19 @@
+.product-card{
+    transition: transform 180ms ease, box-shadow 180ms ease;
+    cursor: pointer;
+  }
+  .product-card:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(17,24,39,.08);
+  }
+  
+  .price{ font-size: 1.05rem; }
+  
+  .fade-in{
+    animation: fadeIn .35s ease both;
+  }
+  @keyframes fadeIn{
+    from{ opacity: 0; transform: translateY(6px); }
+    to{ opacity: 1; transform: translateY(0); }
+  }
+  

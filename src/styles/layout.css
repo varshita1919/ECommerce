@@ -1,0 +1,82 @@
+.amazon-navbar{
+    background: var(--amz-dark) !important;
+  }
+  .amazon-navbar .navbar-toggler{
+    border-color: rgba(255,255,255,.25);
+  }
+  .amazon-navbar .navbar-toggler-icon{
+    filter: invert(1) brightness(2);
+  }
+  
+  .amazon-subnav{
+    background: var(--amz-dark-2);
+  }
+  .amazon-subnav .nav-link{
+    color:#fff;
+    padding: .5rem .75rem;
+  }
+  .amazon-subnav .nav-link.active,
+  .amazon-subnav .nav-link:hover{
+    color:#fff;
+    text-decoration: underline;
+  }
+  
+  .search-wrap{
+    margin: .25rem 1rem;
+    min-width: 280px;
+  }
+  .search-select{
+    max-width: 120px;
+    border-radius: 4px 0 0 4px;
+  }
+  .search-input{
+    border-radius: 0;
+  }
+  .search-btn{
+    border-radius: 0 4px 4px 0;
+  }
+  .bg-amz-yellow{ background: var(--amz-yellow); }
+  .badge.bg-amz-yellow{ background: var(--amz-yellow); }
+  
+  .cart-count{
+    position:absolute;
+    top:-8px;
+    right:-12px;
+  }
+  
+  .card{
+    background: var(--card);
+    border: 1px solid rgba(0,0,0,.06);
+  }
+  [data-theme="dark"] .card,
+  [data-theme="dark"] .list-group-item{
+    border-color: rgba(255,255,255,0.08);
+  }
+  
+  .banner-img{
+    display:block;
+    max-height: 280px;
+    object-fit: cover;
+  }
+  .banner-overlay{
+    position: absolute;
+    bottom: 0;
+    color: #111;
+    background: rgba(255,255,255,.8);
+    border-top-right-radius: 8px;
+  }
+  
+  .product-img{
+    height: 190px;
+    object-fit: cover;
+  }
+  .product-detail-img{
+    height: 360px;
+    object-fit: cover;
+  }
+  
+  @media (max-width: 768px){
+    .banner-overlay{ position: static; background: transparent; }
+    .product-img{ height: 220px; }
+  }
+  
